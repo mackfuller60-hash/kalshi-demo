@@ -1,0 +1,87 @@
+{
+  "markets": [
+    {
+      "ticker": "KXNFLGAME-26SEP09NESEA-NE",
+      "event_ticker": "KXNFLGAME-26SEP09NESEA",
+      "title": "Will New England win the New England vs Seattle Pro Football game?",
+      "category": "Sports",
+      "yes_bid_dollars": "0.3700",
+      "yes_ask_dollars": "0.3800",
+      "last_price_dollars": "0.3800",
+      "status": "active"
+    },
+    {
+      "ticker": "KXNFLGAME-26SEP09NESEA-SEA",
+      "event_ticker": "KXNFLGAME-26SEP09NESEA",
+      "title": "Will Seattle win the New England vs Seattle Pro Football game?",
+      "category": "Sports",
+      "yes_bid_dollars": "0.6200",
+      "yes_ask_dollars": "0.6300",
+      "last_price_dollars": "0.6300",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMLBTEAMTOTAL-26AUG291915BOSNYYG2-NYY8",
+      "event_ticker": "KXMLBTEAMTOTAL-26AUG291915BOSNYYG2",
+      "title": "Will New York Y score over 7.5 runs?",
+      "category": "Sports",
+      "yes_bid_dollars": "0.4500",
+      "yes_ask_dollars": "0.4700",
+      "last_price_dollars": "0.4600",
+      "status": "active"
+    },
+    {
+      "ticker": "KXBTC-26SEP01-T100000",
+      "event_ticker": "KXBTC-26SEP01",
+      "title": "Bitcoin above 100000 on Sep 1?",
+      "category": "Crypto",
+      "yes_bid_dollars": "0.4000",
+      "yes_ask_dollars": "0.4200",
+      "last_price_dollars": "0.4100",
+      "status": "active"
+    },
+    {
+      "ticker": "KXHIGHNY-26SEP01-T85",
+      "event_ticker": "KXHIGHNY-26SEP01",
+      "title": "NYC high temp above 85F on Sep 1?",
+      "category": "Climate and Weather",
+      "yes_bid_dollars": "0.3000",
+      "yes_ask_dollars": "0.3200",
+      "last_price_dollars": "0.3100",
+      "status": "active"
+    },
+    {
+      "ticker": "KXCPI-26SEP-T0.3",
+      "event_ticker": "KXCPI-26SEP",
+      "title": "CPI month-over-month above 0.3%?",
+      "category": "Economics",
+      "yes_bid_dollars": "0.5000",
+      "yes_ask_dollars": "0.5200",
+      "last_price_dollars": "0.5100",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-SHARD1-S20267A6AF7F0646-F83FBED7355",
+      "event_ticker": "KXMVECROSSCATEGORY-SHARD1-S20267A6AF7F0646",
+      "mve_collection_ticker": "KXMVECROSSCATEGORY-SHARD1-R",
+      "mve_selected_legs": [
+        {"event_ticker": "KXNFLGAME-26SEP09NESEA", "market_ticker": "KXNFLGAME-26SEP09NESEA-NE", "side": "yes"},
+        {"event_ticker": "KXNWSLGAME-26AUG28SANRAC", "market_ticker": "KXNWSLGAME-26AUG28SANRAC-RAC", "side": "yes"}
+      ],
+      "title": "yes New England,yes Racing Louisville",
+      "category": "Sports",
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "1.0000",
+      "status": "active"
+    },
+    {
+      "ticker": "KXENTERTAINMENT-26SEP01-T1",
+      "event_ticker": "KXENTERTAINMENT-26SEP01",
+      "title": "Oscar winner announced early?",
+      "category": "Entertainment",
+      "yes_bid_dollars": "0.1000",
+      "yes_ask_dollars": "0.1200",
+      "status": "active"
+    }
+  ]
+}
